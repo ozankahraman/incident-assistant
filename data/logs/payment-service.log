@@ -1,0 +1,11 @@
+2026-12-07T12:40:00 INFO  [payment-service] Payment processed id=PAY-88121 amount=1250.00 TRY
+2026-12-07T13:10:00 INFO  [payment-service] Health check OK db_pool_active=18/50
+2026-12-07T13:30:00 WARN  [payment-service] DB connection pool usage high active=46/50
+2026-12-07T13:35:00 ERROR [payment-service] HikariPool-1 - Connection is not available, request timed out after 30000ms (pool exhausted active=50/50)
+2026-12-07T13:37:00 ERROR [payment-service] Payment failed id=PAY-88342 reason=DB_TIMEOUT
+2026-12-07T13:40:00 WARN  [payment-service] Slow query detected 4.2s: SELECT * FROM transactions WHERE status='PENDING' (missing index?)
+2026-12-07T13:45:00 ERROR [payment-service] HikariPool-1 - Connection is not available, request timed out after 30000ms (pool exhausted active=50/50)
+2026-12-07T13:52:00 ERROR [payment-service] Payment failed id=PAY-88410 reason=DB_TIMEOUT
+2026-12-07T14:00:00 WARN  [payment-service] Possible connection leak detected: connection held > 60s by thread batch-reconcile-3
+2026-12-07T14:10:00 ERROR [payment-service] HikariPool-1 - Connection is not available, request timed out after 30000ms (pool exhausted active=50/50)
+2026-12-07T14:25:00 ERROR [payment-service] Payment failed id=PAY-88577 reason=DB_TIMEOUT

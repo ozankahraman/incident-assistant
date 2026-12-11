@@ -1,0 +1,6 @@
+2026-12-07T13:00:00 INFO  [api-gateway] Route /api/payments upstream=payment-service p95=180ms
+2026-12-07T13:42:00 WARN  [api-gateway] Upstream payment-service slow p95=2300ms route=/api/payments
+2026-12-07T13:46:00 ERROR [api-gateway] Upstream timeout route=/api/payments upstream=payment-service after 5000ms
+2026-12-07T13:54:00 ERROR [api-gateway] Upstream returned 500 route=/api/orders upstream=order-service
+2026-12-07T14:08:00 ERROR [api-gateway] Upstream unavailable route=/api/notifications upstream=notification-service (connection refused)
+2026-12-07T14:20:00 WARN  [api-gateway] Circuit breaker HALF_OPEN for upstream payment-service

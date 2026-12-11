@@ -1,0 +1,3 @@
+2026-12-07T12:45:00 INFO  [auth-service] Token issued user=u-4412
+2026-12-07T13:15:00 WARN  [auth-service] TLS certificate for auth.internal expires in 3 days (2026-12-10T00:00:00Z)
+2026-12-07T14:00:00 INFO  [auth-service] Token refresh OK user=u-1203

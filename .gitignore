@@ -1,0 +1,21 @@
+# Gizli bilgiler
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Üretilen dosyalar
+vector_db/
+runtime/
+reports/*.md
+!reports/.gitkeep
+evaluation/results.json
+
+# IDE
+.idea/
+.vscode/
+.DS_Store

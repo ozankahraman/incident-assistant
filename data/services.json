@@ -1,0 +1,74 @@
+{
+  "simulation_now": "2026-12-07T14:30:00",
+  "services": {
+    "api-gateway": {
+      "status": "DEGRADED",
+      "owner_team": "platform",
+      "critical": true,
+      "replicas": 3,
+      "dependencies": ["payment-service", "order-service", "auth-service", "notification-service", "search-service"],
+      "deployments": [
+        {"version": "v5.1.2", "deployed_at": "2026-12-03T10:15:00", "by": "ci-pipeline", "status": "SUCCESS"}
+      ]
+    },
+    "payment-service": {
+      "status": "DEGRADED",
+      "owner_team": "payments",
+      "critical": true,
+      "replicas": 4,
+      "dependencies": ["postgres-main", "auth-service"],
+      "deployments": [
+        {"version": "v3.8.0", "deployed_at": "2026-12-01T09:00:00", "by": "ci-pipeline", "status": "SUCCESS"}
+      ]
+    },
+    "order-service": {
+      "status": "DEGRADED",
+      "owner_team": "commerce",
+      "critical": true,
+      "replicas": 3,
+      "dependencies": ["postgres-main", "payment-service"],
+      "deployments": [
+        {"version": "v2.3.9", "deployed_at": "2026-11-28T16:40:00", "by": "ci-pipeline", "status": "SUCCESS"},
+        {"version": "v2.4.0", "deployed_at": "2026-12-07T13:48:00", "by": "ci-pipeline", "status": "SUCCESS"}
+      ]
+    },
+    "auth-service": {
+      "status": "OPERATIONAL",
+      "owner_team": "identity",
+      "critical": true,
+      "replicas": 2,
+      "dependencies": [],
+      "deployments": [
+        {"version": "v1.12.4", "deployed_at": "2026-11-20T11:00:00", "by": "ci-pipeline", "status": "SUCCESS"}
+      ]
+    },
+    "notification-service": {
+      "status": "DOWN",
+      "owner_team": "engagement",
+      "critical": false,
+      "replicas": 2,
+      "dependencies": [],
+      "deployments": [
+        {"version": "v0.9.7", "deployed_at": "2026-12-05T14:20:00", "by": "ci-pipeline", "status": "SUCCESS"}
+      ]
+    },
+    "search-service": {
+      "status": "OPERATIONAL",
+      "owner_team": "discovery",
+      "critical": false,
+      "replicas": 2,
+      "dependencies": [],
+      "deployments": [
+        {"version": "v4.0.1", "deployed_at": "2026-11-30T08:30:00", "by": "ci-pipeline", "status": "SUCCESS"}
+      ]
+    },
+    "postgres-main": {
+      "status": "OPERATIONAL",
+      "owner_team": "dba",
+      "critical": true,
+      "replicas": 1,
+      "dependencies": [],
+      "deployments": []
+    }
+  }
+}

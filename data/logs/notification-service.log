@@ -1,0 +1,6 @@
+2026-12-07T13:20:00 INFO  [notification-service] Sent 1200 push notifications batch=BATCH-771
+2026-12-07T13:50:00 WARN  [notification-service] Heap usage 89% after GC
+2026-12-07T14:00:00 WARN  [notification-service] Heap usage 96% after GC, GC pause 2.8s
+2026-12-07T14:04:00 ERROR [notification-service] java.lang.OutOfMemoryError: Java heap space at TemplateCache.load
+2026-12-07T14:05:00 ERROR [notification-service] Container killed: OOMKilled (limit=512Mi) restartCount=3
+2026-12-07T14:10:00 ERROR [notification-service] CrashLoopBackOff: back-off 5m0s restarting failed container

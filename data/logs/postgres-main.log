@@ -1,0 +1,4 @@
+2026-12-07T13:25:00 INFO  [postgres-main] checkpoint complete: wrote 812 buffers
+2026-12-07T13:36:00 WARN  [postgres-main] remaining connection slots are reserved for non-replication superuser connections
+2026-12-07T13:41:00 WARN  [postgres-main] duration: 4210 ms statement: SELECT * FROM transactions WHERE status='PENDING'
+2026-12-07T14:05:00 WARN  [postgres-main] too many clients already (max_connections=100, active=97)
